@@ -1,7 +1,7 @@
-version: "1.4.4"
+version: "1.4.6"
 files:
-  - url: "http://192.168.1.241:59899/fsdownload/qJCWJbU1N/%E5%9B%BE%E7%81%B5%E5%B7%A5%E5%85%B7%E7%AE%B1_1.4.4_windows_x64.exe"
-    sha512: "utOqITqQsVH6znUk5qCfL4AXC1QHi3q5iA4eCrCroxvTFkrm7AL17kIb9bG/3tYQizJSXsW5KMApc/1+MbIdTg=="
-    size: 100554040
+  - url: "http://192.168.1.241:59899/fsdownload/nQhZum7YB/%E5%9B%BE%E7%81%B5%E5%B7%A5%E5%85%B7%E7%AE%B1_1.4.6_windows_x64.exe"
+    sha512: "kDiXzRqTHYiqba/wqNT6LT1E6WiSUsNx2sL9bDf8p+cYKR1YIK2P4WLMjN8R/Vw66qJ2afE7tfq/DJeLiQloTg=="
+    size: 100586356
     arch: x64
-releaseDate: "2026-11-17T07:34:38.731801+00:00"
+releaseDate: "2026-12-07T03:32:47.700561+00:00"
