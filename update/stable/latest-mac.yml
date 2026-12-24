@@ -1,11 +1,11 @@
-version: "1.4.7"
+version: "1.4.8"
 files:
-  - url: "http://192.168.1.241:59899/fsdownload/vunYDkKTf/%E5%9B%BE%E7%81%B5%E5%B7%A5%E5%85%B7%E7%AE%B1_1.4.7_mac_x64.zip"
-    sha512: "todzuMjaWjeJEStgxOvJloQCeo6GAwKKwAo1MJ9DW8TdsOXUwmR3EgnMjpRHpAURqd+h8Lgng1ZUQI6J2+1GqA=="
-    size: 125964001
+  - url: "http://192.168.1.241:59899/fsdownload/AVUehdMQQ/%E5%9B%BE%E7%81%B5%E5%B7%A5%E5%85%B7%E7%AE%B1_1.4.8_mac_x64.zip"
+    sha512: "HpEntCEKTx4ckS1+Tb6BvDhuTG0kp3Zf9XM765SqpDx0Es/TvqY8V9yaRxaNf6UStHnFEv+YXw/6Za7+wpfViQ=="
+    size: 125974529
     arch: x64
-  - url: "http://192.168.1.241:59899/fsdownload/BHGvOt57P/%E5%9B%BE%E7%81%B5%E5%B7%A5%E5%85%B7%E7%AE%B1_1.4.7_mac_arm64.zip"
-    sha512: "JMO5yvh8u0+qgFnrokKmtq+gNJ64T3qCfpzcROUIA9P+oWo6874nF4m0JCTiadtHF+AMqHHYVKqWan4gti1YVw=="
-    size: 120294848
+  - url: "http://192.168.1.241:59899/fsdownload/sKFtUi0hn/%E5%9B%BE%E7%81%B5%E5%B7%A5%E5%85%B7%E7%AE%B1_1.4.8_mac_arm64.zip"
+    sha512: "C7B6ZUhuo+r1mTMJZmi+Eh6QIJr7pOz+udrsOTrlc/P/Gi/Um+lzt8PdpqB3xINixttEwlGLQDz2At+19u3ebA=="
+    size: 120305372
     arch: arm64
-releaseDate: "2026-12-19T03:47:20.501552+00:00"
+releaseDate: "2026-12-24T08:43:21.187349+00:00"
